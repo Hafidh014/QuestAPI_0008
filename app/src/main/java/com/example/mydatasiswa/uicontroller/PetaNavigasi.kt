@@ -21,3 +21,11 @@ fun DataSiswaApp(
         modifier = modifier
     )
 }
+
+@Composable
+fun HostNavigasi(
+    navController: NavHostController,
+    modifier: Modifier = Modifier
+) {
+
+}
