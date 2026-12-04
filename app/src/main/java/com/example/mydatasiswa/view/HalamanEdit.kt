@@ -23,5 +23,14 @@ fun EditSiswaScreen(
 ) {
     val coroutineScope = rememberCoroutineScope()
 
-
+    Scaffold(
+        modifier = modifier,
+        topBar = {
+            SiswaTopAppBar(
+                title = stringResource(DestinasiEdit.titleRes),
+                canNavigateBack = true,
+                navigateUp = onNavigateUp
+            )
+        }
+    ) {}
 }
