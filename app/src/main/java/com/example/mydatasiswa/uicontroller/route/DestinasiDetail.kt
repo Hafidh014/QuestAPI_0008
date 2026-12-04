@@ -1,4 +1,9 @@
 package com.example.mydatasiswa.uicontroller.route
 
-object DestinasiDetail {
+import com.example.mydatasiswa.R
+
+object DestinasiDetail: DestinasiNavigasi {
+    override val route = "detail_siswa"
+    override val titleRes = R.string.detail_siswa
+
 }
