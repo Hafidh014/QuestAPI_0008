@@ -121,7 +121,18 @@ fun DaftarSiswa(
     onSiswaClick: (DataSiswa) -> Unit,
     modifier: Modifier = Modifier
 ){
-
+    LazyColumn(modifier = modifier) {
+        items(
+            items = itemSiswa,
+            key = { siswa -> siswa.id }
+        ) { person ->
+            ItemSiswa(
+                siswa = person,
+                modifier = Modifier
+                    .padding(dimensionResource(id = R.dimen.padding_small))
+            )
+        }
+    }
 }
 
 @Composable
