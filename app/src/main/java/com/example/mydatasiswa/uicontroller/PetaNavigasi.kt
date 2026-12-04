@@ -12,23 +12,12 @@ import com.example.mydatasiswa.view.EntrySiswaScreen
 import com.example.mydatasiswa.view.HomeScreen
 
 @Composable
-fun DataSiswaApp(navController: NavHostController = rememberNavController(), modifier: Modifier){
-    HostNavigasi(navController = navController)
-}
-
-@Composable
-fun HostNavigasi(
-    navController: NavHostController,
+fun DataSiswaApp(
+    navController: NavHostController = rememberNavController(),
     modifier: Modifier = Modifier
-){
-    NavHost(navController = navController, startDestination = DestinasiHome.route, modifier = modifier ){
-        composable(DestinasiHome.route) {
-            HomeScreen(navigateToItemEntry = { navController.navigate(DestinasiEntry.route) },
-
-                )
-        }
-        composable(DestinasiEntry.route){
-            EntrySiswaScreen(navigateBack = { navController.navigate(DestinasiHome.route) })
-        }
-    }
+) {
+    HostNavigasi(
+        navController = navController,
+        modifier = modifier
+    )
 }
