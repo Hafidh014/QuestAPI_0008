@@ -2,3 +2,5 @@
 
 maaf mas ini punya saya xamppnya conect tetapi datanya idak mau masuk
 <img width="1385" height="824" alt="image" src="https://github.com/user-attachments/assets/83f8fdb6-3712-4f4c-bc90-31ad4821c5f1" />
+
+<img width="1236" height="834" alt="image" src="https://github.com/user-attachments/assets/7b3f1b1a-3ee3-4090-8ce1-5e86cf263c8e" />
