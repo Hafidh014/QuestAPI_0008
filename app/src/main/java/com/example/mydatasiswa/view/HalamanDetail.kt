@@ -108,3 +108,19 @@ private fun BodyDetailDataSiswa(
         }
     }
 }
+
+@Composable
+fun DetailDataSiswa(siswa: DataSiswa, modifier: Modifier = Modifier) {
+    Card(modifier = modifier) {
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(dimensionResource(id = R.dimen.padding_medium)),
+            verticalArrangement = Arrangement.spacedBy(dimensionResource(id = R.dimen.padding_medium))
+        ) {
+            BarisDetailData(R.string.nama1, siswa.nama)
+            BarisDetailData(R.string.alamat1, siswa.alamat)
+            BarisDetailData(R.string.telpon1, siswa.telpon)
+        }
+    }
+}
